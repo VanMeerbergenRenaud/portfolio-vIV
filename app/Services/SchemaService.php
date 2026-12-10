@@ -213,7 +213,8 @@ class SchemaService
             ],
             'knowsAbout' => [
                 'Laravel', 'PHP', 'Livewire', 'Tailwind CSS', 'Alpine.js',
-                'Vue.js', 'JavaScript', 'MySQL', 'Git', 'Docker', 'Filament',
+                'Vue.js', 'JavaScript', 'TypeScript', 'MySQL', 'PostgreSQL', 'Git', 'Docker', 'Filament',
+                'Pest', 'GSAP', 'Statamic', 'WordPress', 'Laravel Forge', 'Figma',
             ],
             'sameAs' => [
                 'https://github.com/VanMeerbergenRenaud',
