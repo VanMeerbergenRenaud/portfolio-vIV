@@ -61,6 +61,8 @@
                                             : asset('img/placeholder.png')
                                     }}"
                                      alt=""
+                                     loading="lazy"
+                                     decoding="async"
                                      class="w-full h-full rounded-2xl object-cover"
                                 >
                             </li>
@@ -108,6 +110,8 @@
                                                 : asset('img/placeholder.png')
                                         }}"
                                     alt="{{ $testimonial->name }}"
+                                    loading="lazy"
+                                    decoding="async"
                                     class="w-10 h-10 rounded-xl object-cover no-reveal"
                                 >
                                 <div class="flex flex-col gap-0.5">
@@ -187,6 +191,8 @@
                                                     : asset('img/placeholder.png')
                                             }}"
                                         alt="{{ $testimonial->name }}"
+                                        loading="lazy"
+                                        decoding="async"
                                         class="w-10 h-10 lg:w-13 lg:h-13 rounded-xl object-cover no-reveal"
                                     >
                                     <div class="flex flex-col gap-0.5">
