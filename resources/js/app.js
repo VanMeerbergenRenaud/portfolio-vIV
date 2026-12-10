@@ -1,9 +1,14 @@
-import hljs from 'highlight.js';
+/* highlight.js n'est chargé que sur les pages qui affichent du code (articles) */
+let highlighter;
+const loadHighlighter = () => (highlighter ??= import('./highlight.js').then((module) => module.default));
 
 document.addEventListener('livewire:navigated', () => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    document.querySelectorAll('pre code').forEach(hljs.highlightElement);
+    const codeBlocks = document.querySelectorAll('pre code');
+    if (codeBlocks.length) {
+        loadHighlighter().then((hljs) => codeBlocks.forEach((block) => hljs.highlightElement(block)));
+    }
 
     const textRevealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -14,7 +19,8 @@ document.addEventListener('livewire:navigated', () => {
         });
     }, { threshold: reducedMotion ? 0 : 0.2, rootMargin: '0px 0px -2px 0px' });
 
-    document.querySelectorAll('.smooth-reval-effect, svg, img').forEach(el => {
+    // L'image principale (LCP, fetchpriority="high") ne doit jamais être masquée puis révélée par le JS
+    document.querySelectorAll('.smooth-reval-effect, svg, img:not([fetchpriority="high"])').forEach(el => {
         el.classList.add('reveal-scroll');
         textRevealObserver.observe(el);
     });

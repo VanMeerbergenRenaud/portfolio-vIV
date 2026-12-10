@@ -12,7 +12,7 @@
                     <span class="text-red" aria-hidden="true">|</span>
                     <x-font.text>À propos de moi</x-font.text>
                 </div>
-                <x-font.text-sm class="text-gray-medium">2025</x-font.text-sm>
+                <x-font.text-sm class="text-gray-medium">2026</x-font.text-sm>
             </div>
 
             <x-font.title-2xl class="mb-6">
@@ -31,6 +31,13 @@
                 </x-font.title-lg>
             </a>
 
+            <x-font.text-md class="flex items-center gap-2 mb-6">
+                <span class="bg-green-400 rounded-full w-2 h-2 shrink-0" aria-hidden="true"></span>
+                Disponible dès janvier 2027
+                <span class="text-red" aria-hidden="true">·</span>
+                <span class="text-gray-medium">temps plein ou mi-temps</span>
+            </x-font.text-md>
+
             <div class="pr-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
                 <a href="tel:+32470596065"
                    class="flex items-center gap-2 text-gray-medium hover:text-dark-primary transition-colors"
@@ -46,6 +53,11 @@
                    class="flex items-center gap-2 text-gray-medium hover:text-dark-primary transition-colors"
                 >
                     <span class="text-red">→</span> github.com/VanMeerbergenRenaud
+                </a>
+                <a href="https://www.linkedin.com/in/renaud-van-meerbergen/" target="_blank"
+                   class="flex items-center gap-2 text-gray-medium hover:text-dark-primary transition-colors"
+                >
+                    <span class="text-red">→</span> linkedin.com/in/renaud-van-meerbergen
                 </a>
                 <a href="https://maps.app.goo.gl/qY7TrBUW6BLtoNBn7" target="_blank"
                    class="flex items-center gap-2 text-gray-medium hover:text-dark-primary transition-colors"
@@ -67,7 +79,9 @@
             <x-font.text-lg class="text-gray-medium max-w-225 leading-relaxed">
                 Je suis un alchimiste du chaos maîtrisé, je transforme des tickets douteux en résultats solides, le tout accompagné d'une playlist mythique.
                 Fondamentalement, c'est la passion du travail bien fait qui me guide. Si je passe 30 minutes à centrer une image, ce n'est pas par hasard, mais par pur souci d'excellence visuelle. Loin de vouloir complexifier le code pour briller, je cherche avant tout la solution la plus fiable et la plus simple possible.
-                Mon approche est celle d'un artisan qui accorde autant d'importance à la stabilité technique qu'au confort des utilisateurs. Je suis là pour bâtir du durable, avec sérieux, écoute et bonne humeur.<br>
+                Mon approche est celle d'un artisan qui accorde autant d'importance à la stabilité technique qu'au confort des utilisateurs.
+                Formé aux techniques graphiques, je fais le pont entre le design et le code : sites et applications Laravel, de la maquette à la mise en ligne.
+                Je cherche une agence ou un studio où m'investir sur le long terme, pour bâtir du durable, avec sérieux, écoute et bonne humeur.<br>
             </x-font.text-lg>
         </section>
 
@@ -94,7 +108,19 @@
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
-                            <x-font.text class="text-gray-medium">SQL (J'aime les relations compliquées)</x-font.text>
+                            <x-font.text class="text-gray-medium">Livewire (Du PHP qui se prend pour du JavaScript)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Filament (Mon antidépresseur frontend)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">MySQL · PostgreSQL (J'aime les relations compliquées)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Pest (Des tests qui font plaisir)</x-font.text>
                         </li>
                     </ul>
                 </div>
@@ -114,6 +140,14 @@
                             <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
                             <x-font.text class="text-gray-medium">Alpine.js (Le jQuery du futur)</x-font.text>
                         </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">TypeScript (JavaScript qui a fait des études)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">GSAP (Des animations douces comme du beurre)</x-font.text>
+                        </li>
                     </ul>
                 </div>
 
@@ -130,7 +164,33 @@
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Laravel Forge (Déployer sans suer)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Figma (De la maquette au code, et retour)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Claude Code (Le binôme qui ne boit pas de café)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
                             <x-font.text class="text-gray-medium">CI/CD (La roulette russe du vendredi)</x-font.text>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <x-font.text-md class="font-medium mb-3">CMS</x-font.text-md>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">Statamic (Le CMS qui range ses fichiers)</x-font.text>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
+                            <x-font.text class="text-gray-medium">WordPress (La bête sauvage, apprivoisée)</x-font.text>
                         </li>
                     </ul>
                 </div>
@@ -171,34 +231,28 @@
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-red"></div>
 
                     <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
-                        <x-font.text-md class="font-medium">Stage - Développeur frontend</x-font.text-md>
-                        <x-font.text-sm class="text-gray-medium">Sept. 2024 – Déc. 2024</x-font.text-sm>
+                        <x-font.text-md class="font-medium">Développeur web indépendant</x-font.text-md>
+                        <x-font.text-sm class="text-gray-medium">Juil. 2026 – aujourd'hui</x-font.text-sm>
                     </div>
 
                     <x-font.text class="my-3">
-                        <a href="https://www.spade.be/fr/" class="text-red" target="_blank"
-                           aria-label="Vers le site de Spade">
-                            SPADE · Bruxelles
+                        <a href="https://linectis.com/" class="text-red" target="_blank"
+                           aria-label="Vers le site de Linectis">
+                            LINECTIS
                         </a>
                     </x-font.text>
 
                     <ul class="space-y-4 mt-4">
-                        <li class="flex items-center gap-2">
+                        <li class="flex items-start gap-2">
                             <span class="text-red">→</span>
                             <x-font.text class="text-gray-medium">
-                                Chasseur de trésor dans du code fossilisé PHP 5.6.
+                                Sites web et applications pour plusieurs clients, dont le club de handball <a href="https://hcsprimont.be/" class="underline text-red" target="_blank" aria-label="Vers le site de HC Sprimont">HC Sprimont</a>, une artisane cirière formatrice (<a href="https://babuzi.fr/" class="underline text-red" target="_blank" aria-label="Vers le site de Babuzi">Babuzi</a>) et bien d'autres.
                             </x-font.text>
                         </li>
-                        <li class="flex items-center gap-2">
+                        <li class="flex items-start gap-2">
                             <span class="text-red">→</span>
                             <x-font.text class="text-gray-medium">
-                                Dompteur de WordPress sauvage sans protection.
-                            </x-font.text>
-                        </li>
-                        <li class="flex items-center gap-2">
-                            <span class="text-red">→</span>
-                            <x-font.text class="text-gray-medium">
-                                J'ai appris à aimer les réunions sur Slack.
+                                Une activité que je compte poursuivre.
                             </x-font.text>
                         </li>
                     </ul>
@@ -208,7 +262,35 @@
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-medium"></div>
 
                     <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
-                        <x-font.text-md class="font-medium">Développeur fullstack</x-font.text-md>
+                        <x-font.text-md class="font-medium">Support administratif</x-font.text-md>
+                        <x-font.text-sm class="text-gray-medium">Avr. 2026 – Déc. 2026</x-font.text-sm>
+                    </div>
+
+                    <x-font.text class="my-3">
+                        TECHEM · Liège
+                    </x-font.text>
+
+                    <ul class="space-y-4 mt-4">
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                Gestion des rendez-vous et des techniciens, suivi des fiches techniques, traitement des mails et des appels clients au quotidien.
+                            </x-font.text>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                En parallèle, développement de plusieurs outils internes pour optimiser la gestion du planning, de la flotte de véhicules et du stock d'appareils de l'entreprise.
+                            </x-font.text>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="border-l-2 border-gray-medium pl-6 relative">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-medium"></div>
+
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
+                        <x-font.text-md class="font-medium">Développeur web</x-font.text-md>
                         <x-font.text-sm class="text-gray-medium">Août 2025 - Sept. 2025</x-font.text-sm>
                     </div>
 
@@ -223,7 +305,7 @@
                         <li class="flex items-start gap-2">
                             <span class="text-red">→</span>
                             <x-font.text class="text-gray-medium">
-                                Concrétisation d'un SaaS en 4 semaines chrono.
+                                SaaS Laravel et Filament de gestion d'activités ludiques, livré en 1 mois, en totale autonomie.
                             </x-font.text>
                         </li>
                         <li class="flex items-start gap-2">
@@ -241,6 +323,48 @@
                     </ul>
                 </div>
 
+                <div class="border-l-2 border-gray-medium pl-6 relative">
+                    <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-medium"></div>
+
+                    <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-2">
+                        <x-font.text-md class="font-medium">Stagiaire développeur web</x-font.text-md>
+                        <x-font.text-sm class="text-gray-medium">Sept. 2024 – Déc. 2024</x-font.text-sm>
+                    </div>
+
+                    <x-font.text class="my-3">
+                        <a href="https://www.spade.be/fr/" class="text-dark-primary" target="_blank"
+                           aria-label="Vers le site de Spade">
+                            SPADE · Bruxelles
+                        </a>
+                    </x-font.text>
+
+                    <ul class="space-y-4 mt-4">
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                Chasseur de trésor dans du code fossilisé : migration de sites WordPress de PHP 5.6 à 8.2.
+                            </x-font.text>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                Dompteur de WordPress sauvage : blocs et site sur mesure.
+                            </x-font.text>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                Participation à l'outil interne de génération automatique de sites.
+                            </x-font.text>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-red">→</span>
+                            <x-font.text class="text-gray-medium">
+                                J'ai appris à aimer les réunions sur Slack.
+                            </x-font.text>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </section>
 
@@ -257,7 +381,7 @@
                 <div class="border-l-2 border-red pl-6 relative">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-red"></div>
 
-                    <x-font.text-md class="font-medium mb-2">Bachelier en Informatique</x-font.text-md>
+                    <x-font.text-md class="font-medium mb-2">Bachelier en Techniques graphiques, orientation web</x-font.text-md>
                     <x-font.text class="text-red mb-2">
                         <a href="https://www.hepl.be/fr/techniques-infographiques/web"
                            aria-label="Vers le site de l'HEPL"
@@ -266,7 +390,7 @@
                             HEPL - INPRES
                         </a>
                     </x-font.text>
-                    <x-font.text-sm class="text-gray-medium mb-3">2021 – 2025</x-font.text-sm>
+                    <x-font.text-sm class="text-gray-medium mb-3">2021 – 2025 · Grande distinction</x-font.text-sm>
 
                     <x-font.text class="text-gray-medium leading-relaxed">
                         Formation d'élite qui m'a transformé en couteau suisse humain du code. Encadré par des experts,
@@ -275,12 +399,19 @@
                         base de données d'une main. J'ai aussi développé l'art subtil de réaliser des requêtes SQL
                         performantes sans perdre la raison. Résultat : je code propre, je livre en prod sans trembler.
                     </x-font.text>
+
+                    <x-font.text class="text-gray-medium leading-relaxed mt-3">
+                        TFE :
+                        <a href="https://family-nest.on-forge.com/" class="underline text-red" target="_blank"
+                           aria-label="Vers le site de FamilyNest">FamilyNest</a>,
+                        SaaS de gestion du budget familial (500 h).
+                    </x-font.text>
                 </div>
 
                 <div class="border-l-2 border-gray-medium pl-6 relative">
                     <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-medium"></div>
 
-                    <x-font.text-md class="font-medium mb-2">Ingénieur Industriel</x-font.text-md>
+                    <x-font.text-md class="font-medium mb-2">Études d'ingénieur industriel</x-font.text-md>
                     <x-font.text class="b-2">
                         <a href="https://www.helmo.be/campus/helmo-campus-de-lourthe/institut-gramme"
                            class="text-dark-primary uppercase"
@@ -318,11 +449,11 @@
                     <ul class="space-y-2">
                         <li class="flex items-center gap-2">
                             <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
-                            <x-font.text class="text-gray-medium">Français (dyslexique)</x-font.text>
+                            <x-font.text class="text-gray-medium">Français (C2, malgré la dyslexie)</x-font.text>
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="w-1.5 h-1.5 bg-red rounded-full"></span>
-                            <x-font.text class="text-gray-medium">Anglais (as good as you need)</x-font.text>
+                            <x-font.text class="text-gray-medium">Anglais (B2, as good as you need)</x-font.text>
                         </li>
                     </ul>
                 </div>

@@ -56,6 +56,10 @@ return [
             'url' => env('AWS_URL'),
             'endpoint' => env('AWS_ENDPOINT'),
             'use_path_style_endpoint' => env('AWS_USE_PATH_STYLE_ENDPOINT', false),
+            // Cache navigateur long pour les fichiers envoyés à partir de maintenant (images du site)
+            'options' => [
+                'CacheControl' => 'public, max-age=31536000, immutable',
+            ],
             'throw' => false,
             'report' => false,
         ],

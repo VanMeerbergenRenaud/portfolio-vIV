@@ -62,6 +62,8 @@
                     <img
                         :src="services[activeService]?.image_url || services[0].image_url"
                         :alt="services[activeService]?.title || 'Service'"
+                        loading="lazy"
+                        decoding="async"
                         class="w-full h-full min-h-75 object-cover transition-opacity duration-500 bg-transparent"
                     >
                 </div>

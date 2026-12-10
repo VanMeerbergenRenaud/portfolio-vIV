@@ -59,6 +59,21 @@
     @endif
 </title>
 
+<!-- Performance : connexion anticipée au stockage des images + préchargement de l'image LCP (accueil) -->
+@if(!empty($heroImage))
+    @php($heroImageParts = parse_url($heroImage))
+    @if(!empty($heroImageParts['host']))
+        <link rel="preconnect" href="{{ ($heroImageParts['scheme'] ?? 'https').'://'.$heroImageParts['host'] }}">
+    @endif
+    <link rel="preload" as="image" href="{{ $heroImage }}" fetchpriority="high">
+@endif
+
+<!-- Performance : préchargement des polices du texte courant (évite le saut de mise en page au swap) -->
+@unless(\Illuminate\Support\Facades\Vite::isRunningHot())
+    <link rel="preload" as="font" type="font/woff2" href="{{ \Illuminate\Support\Facades\Vite::asset('public/fonts/geist/Regular.woff2') }}" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="{{ \Illuminate\Support\Facades\Vite::asset('public/fonts/geist/Medium.woff2') }}" crossorigin>
+@endunless
+
 <!-- Styles -->
 @livewireStyles
 @vite(['resources/css/app.css', 'resources/js/app.js'])
